@@ -109,7 +109,7 @@ html,body{
         <img src="https://run.celeritous.xct.f5.si/img/editor/stop.svg" id="stage-stop"></div><div id="stage-header-l">
         <img src="https://run.celeritous.xct.f5.si/img/editor/bigstage.svg" id="stage-bigstage"></div>
       </div>
-      <canvas width="960" height="720" id="stage-canvas">
+      <canvas width="960" height="720" id="stage-canvas"></canvas>
     </div>
     <div id="rd-set">
       <div id="rd-set-sp">
