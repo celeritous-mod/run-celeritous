@@ -103,10 +103,24 @@ html,body{
   </div>
   <div id="editor-r">
     <div id="stage">
-      <div id="stage-header"></div>
+      <div id="stage-header"><div id="stage-header-l">
+        <img src="https://run.celeritous.xct.f5.si/img/editor/start.svg" id="stage-start">
+        <img src="https://run.celeritous.xct.f5.si/img/editor/pause.svg" id="stage-pause">
+        <img src="https://run.celeritous.xct.f5.si/img/editor/stop.svg" id="stage-stop"></div><div id="stage-header-l">
+        <img src="https://run.celeritous.xct.f5.si/img/editor/bigstage.svg" id="stage-bigstage"></div>
+      </div>
       <canvas width="960" height="720" id="stage-canvas">
     </div>
     <div id="rd-set">
+      <div id="rd-set-sp">
+        <div id="rd-sp-1"><span>スプライト</span>
+        <input type="text" id="sp-name-input" placeholder="名前" value="スプライト1"></div>
+        <div id="rd-sp-2"><span>x</span>
+        <input type="number" id="sp-name-input" placeholder="名前" value="0"></div>
+        <div id="rd-sp-3"></div>
+        <div id="rd-sp-4"></div>
+      </div>
+      <div id="rd-set-ste"></div>
     </div>
   </div>
 </div>`);
