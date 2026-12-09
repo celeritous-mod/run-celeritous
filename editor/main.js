@@ -84,7 +84,7 @@ html,body{
   <div id="h-hens"><img src="https://run.celeritous.xct.f5.si/img/editor/h-hens.svg">
   <span>編集</span><img src="https://run.celeritous.xct.f5.si/img/editor/h-drop.svg"></div>
   <div id="h-tensen"></div>
-  <div id="h-input"><input type="text" id="title-input" placeholder="プロジェクトのタイトル" value="プロジェクト"></input></div>
+  <div id="h-input"><input type="text" id="title-input" placeholder="プロジェクトのタイトル" value="プロジェクト"></div>
   <div id="h-pro"><img src="https://run.celeritous.xct.f5.si/img/editor/h-pro.svg"><span>プロジェクトページを見る</span></div>
 </header>
 <div id="editor-a">
@@ -102,10 +102,11 @@ html,body{
     <div id="backpack"><div id="backpack-h">バックパック</div></div>
   </div>
   <div id="editor-r">
-    <div id="stage"></div>
-    <div id="sp-ste">
-      <div id="r-sp"><div id="r-sp-u"></div><div id="r-sp-d"></div></div>
-      <div id="r-ste"><div id="r-ste-h">ステージ</div><div id="r-ste-img"></div><div id="r-ste-n">背景</div><div id="r-ste-co"></div></div>
+    <div id="stage">
+      <div id="stage-header"></div>
+      <canvas width="960" height="720" id="stage-canvas">
+    </div>
+    <div id="rd-set">
     </div>
   </div>
 </div>`);
