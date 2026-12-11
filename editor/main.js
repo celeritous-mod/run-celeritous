@@ -112,13 +112,16 @@ html,body{
       <canvas width="960" height="720" id="stage-canvas"></canvas>
     </div>
     <div id="rd-set">
-      <div id="rd-set-sp">
+      <div id="rd-set-sp"><div id="rd-set-sp-1">
         <div id="rd-sp-1"><span>スプライト</span>
         <input type="text" id="sp-name-input" placeholder="名前" value="スプライト1"></div>
         <div id="rd-sp-2"><span>x</span>
-        <input type="number" id="sp-name-input" placeholder="名前" value="0"></div>
-        <div id="rd-sp-3"></div>
-        <div id="rd-sp-4"></div>
+        <input type="number" id="sp-name-input" placeholder="x" value="0"></div>
+        <div id="rd-sp-3"><span>y</span><input type="number" id="sp-name-input" placeholder="x" value="0">
+        </div></div>
+        <div id="rd-set-sp-2"><div id="rd-sp-4">
+         </div>
+        </div>
       </div>
       <div id="rd-set-ste"></div>
     </div>
