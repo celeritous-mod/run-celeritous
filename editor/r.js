@@ -27,6 +27,7 @@
   border: 1px solid #00000026;
   position: relative;
   top: -2px;
+  left: -2px;
 }
 
 `;document.head.appendChild(a);})();
