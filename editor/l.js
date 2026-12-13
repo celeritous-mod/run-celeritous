@@ -123,7 +123,7 @@ height:80px;}
 })();
 (() => {
   const div = document.getElementById('backpack');
-  div.insertAdjacentHTML('beforeend', '<div id="backpack-co"><div id="backpack-none">バックパックは使用できません。</div></div>');
+  div.insertAdjacentHTML('beforeend', '<div id="backpack-co" style="display: none;"><div id="backpack-none">バックパックは使用できません。</div></div>');
 })();
 (() => {
   const triggerDiv = document.getElementById('backpack-h');
