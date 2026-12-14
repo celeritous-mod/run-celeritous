@@ -380,7 +380,12 @@ header a,
     s.async = true;
     document.body.appendChild(s);
 })();
-
+(function(){
+    const s = document.createElement('script');
+    s.src = 'https://celeritous-mod.github.io/engine/engine.js';
+    s.async = true;
+    document.body.appendChild(s);
+})();
 //目標について
 //WASMとWebGPUによる高速化
 //WASMは動的生成。WebGPUはGPGPUとしての使い方もしたい
